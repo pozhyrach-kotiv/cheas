@@ -1,11 +1,11 @@
 import {
-  Color,
-  GameState,
-  Move,
-  Piece,
-  PieceType,
-  Square,
-  StandId,
+  type Color,
+  type GameState,
+  type Move,
+  type Piece,
+  type PieceType,
+  type Square,
+  type StandId,
   oppositeColor,
 } from './types.ts';
 

@@ -1,9 +1,9 @@
 import {
-  Color,
-  GameState,
-  Piece,
-  PieceType,
-  Square,
+  type Color,
+  type GameState,
+  type Piece,
+  type PieceType,
+  type Square,
   oppositeColor,
 } from './types.ts';
 

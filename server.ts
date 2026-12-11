@@ -23,7 +23,7 @@ import {
   swapSetupPieces,
   toggleFabianQueenSuppress,
 } from './src/chess/engine.ts';
-import { Color, GameMode, GameState, PieceType, Square, StandId } from './src/chess/types.ts';
+import type { Color, GameMode, GameState, PieceType, Square, StandId } from './src/chess/types.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
